@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @samridh-111
 - 👀 I’m interested in Backend development and Cyber Security
 - 🌱 I’m currently working in Python, Go and JavaScript
-- 💞️ I’m looking to collaborate on Python integrations
+- 💞️ I’m looking to collaborate on Python and Go integrations
 - 📫 How to reach me - samridhsuresh321@gmail.com
